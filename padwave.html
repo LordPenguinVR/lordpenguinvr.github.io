@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PadWave</title>
+<style>
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #0e1014;
+    color: #e8eaef;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 48px;
+    border-bottom: 1px solid #1c2028;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 18px;
+  }
+  .bars {
+    display: flex;
+    gap: 3px;
+    align-items: flex-end;
+    height: 20px;
+  }
+  .bars span {
+    width: 4px;
+    background: #3d8bff;
+    border-radius: 2px;
+  }
+  nav a {
+    color: #8a93a6;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 14px;
+  }
+  nav a:hover { color: #e8eaef; }
+  .hero {
+    text-align: center;
+    padding: 90px 20px 50px;
+  }
+  h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0 0 14px;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  .desc {
+    color: #8a93a6;
+    font-size: 17px;
+    max-width: 500px;
+    margin: 0 auto 28px;
+  }
+  .btn {
+    background: #3d8bff;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    display: inline-block;
+  }
+  .btn:hover { background: #5aa0ff; }
+  .hint {
+    margin-top: 10px;
+    color: #6a7385;
+    font-size: 13px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    max-width: 960px;
+    margin: 40px auto 80px;
+    padding: 0 20px;
+  }
+  .card {
+    background: #151820;
+    border: 1px solid #232833;
+    border-radius: 12px;
+    padding: 22px;
+  }
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .card p {
+    margin: 0;
+    color: #8a93a6;
+    font-size: 14px;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: #6a7385;
+    font-size: 13px;
+    border-top: 1px solid #1c2028;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <div class="bars">
+      <span style="height:8px"></span>
+      <span style="height:14px"></span>
+      <span style="height:20px"></span>
+      <span style="height:14px"></span>
+      <span style="height:8px"></span>
+    </div>
+    PadWave
+  </div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<div class="hero" id="download">
+  <h1>Play any MIDI keyboard<br>like a real instrument.</h1>
+  <p class="desc">PadWave is a lightweight soft synth for the Akai LPK-25, MPK Mini, and other MIDI controllers. Piano sounds, instruments, drum pads, and more.</p>
+  <a class="btn" href="https://download848.mediafire.com/cii47g8voi1gnU9KbNvnf0DV9z3NbGZsLKrhWDgwT8mPO5hknBHPYoGWW4LJ1xnCM9eoDEdYcziQ565CGquLn3kUmVhgeIaEjhFOy2Q8qs0VdbJNPJnYrhDSmbaQAWV6bLy1KaURXN-_4tl1hNu6pTA-aR5q-158lMD_Bm88U5LqAw/chjsf50jolip0xb/PadWave.exe" download>Download for Windows</a>
+  <div class="hint">Standalone .exe — no installation required.</div>
+</div>
+
+<div class="grid" id="features">
+  <div class="card">
+    <h3>Piano & Instruments</h3>
+    <p>Play keys with velocity. Switch between Grand Piano, Rhodes, Organ, Synth, Guitar, Flute, and more.</p>
+  </div>
+  <div class="card">
+    <h3>Drum Pads</h3>
+    <p>Works with MPK Mini pads. Multiple drum kits: Realistic, 808, House, Trap, Electro. Remap pads to match your controller.</p>
+  </div>
+  <div class="card">
+    <h3>8-Bit Mode</h3>
+    <p>Switch to 8-bit sounds and choose waveforms: Square, Sawtooth, Triangle, Pulse, Noise.</p>
+  </div>
+  <div class="card">
+    <h3>Visual Feedback</h3>
+    <p>Keys light up when played. Flying notes rise like Synthesia. Resizable window.</p>
+  </div>
+</div>
+
+<footer>PadWave — Soft synth for MIDI keyboards.</footer>
+</body>
+</html>
